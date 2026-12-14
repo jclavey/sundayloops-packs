@@ -6,9 +6,11 @@ Free looping motion backgrounds for worship lyrics, made with [SundayLoops](http
 
 ## Packs
 
+<!-- sl:packs -->
 | Pack | What's in it |
 |---|---|
 | [`examples`](examples/) | The six examples from the website: Star over clouds, Golden glow, Window light, Twin haze, Prism lights and Deep triangles. |
+<!-- /sl:packs -->
 
 ## Licence
 

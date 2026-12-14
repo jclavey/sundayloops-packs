@@ -1,0 +1,57 @@
+{
+  "tag": "examples",
+  "title": "SundayLoops examples",
+  "summary": "Free looping motion backgrounds for worship lyrics, made with SundayLoops: the examples from the website and loops for the church seasons.",
+  "loops": [
+    {
+      "id": "star-over-clouds",
+      "name": "Star over clouds",
+      "seasons": [
+        "Christmas",
+        "Epiphany"
+      ],
+      "description": "A sharp gold star with soft rays over marbled clouds, warming to gold below."
+    },
+    {
+      "id": "golden-glow",
+      "name": "Golden glow",
+      "seasons": [
+        "Christmas"
+      ],
+      "description": "Gold glitter rising through warm light from below."
+    },
+    {
+      "id": "window-light",
+      "name": "Window light",
+      "seasons": [
+        "Lent",
+        "Holy Week"
+      ],
+      "description": "Light moving behind a stained-glass window, with a gold cross."
+    },
+    {
+      "id": "twin-haze",
+      "name": "Twin haze",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Teal and violet smoke drifting past each other in opposite directions."
+    },
+    {
+      "id": "prism-lights",
+      "name": "Prism lights",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Hexagons of blue, pink and amber light drifting on two depths."
+    },
+    {
+      "id": "deep-triangles",
+      "name": "Deep triangles",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Nested blue and orange triangles turning slowly, with rings moving outward like a tunnel."
+    }
+  ]
+}

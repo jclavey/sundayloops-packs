@@ -1,0 +1,6 @@
+# Videos and release builds go on GitHub releases, not in git
+*.mp4
+*.mov
+*.zip
+dist/
+.DS_Store

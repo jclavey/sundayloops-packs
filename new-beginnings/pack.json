@@ -1,0 +1,55 @@
+{
+  "tag": "new-beginnings",
+  "title": "New Beginnings",
+  "summary": "Six free looping motion backgrounds for worship lyrics, made with SundayLoops: abstract light and colour for the New Year and any Sunday.",
+  "loops": [
+    {
+      "id": "new-horizon",
+      "name": "New horizon",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Folds of coral and rose silk under the glow of a rising sun."
+    },
+    {
+      "id": "clear-path",
+      "name": "Clear path",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Fine teal and mint lines flowing towards a soft light."
+    },
+    {
+      "id": "ripple-out",
+      "name": "Ripple out",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Electric-blue rings spreading slowly from one small light."
+    },
+    {
+      "id": "open-door",
+      "name": "Open door",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Neon squares in pink and cyan, with light travelling round them."
+    },
+    {
+      "id": "through-the-glass",
+      "name": "Through the glass",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Tall panes of purple, rose and peach glass, lit from behind."
+    },
+    {
+      "id": "quiet-tide",
+      "name": "Quiet tide",
+      "seasons": [
+        "Any Sunday"
+      ],
+      "description": "Soft silver dots swelling and shrinking in slow waves."
+    }
+  ]
+}

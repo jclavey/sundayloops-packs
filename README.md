@@ -10,6 +10,7 @@ Free looping motion backgrounds for worship lyrics, made with [SundayLoops](http
 | Pack | What's in it |
 |---|---|
 | [`examples`](examples/) | The six examples from the website: Star over clouds, Golden glow, Window light, Twin haze, Prism lights and Deep triangles. |
+| [`new-beginnings`](new-beginnings/) | Six abstract loops for the New Year and any Sunday: New horizon, Clear path, Ripple out, Open door, Through the glass and Quiet tide. |
 <!-- /sl:packs -->
 
 ## Licence
